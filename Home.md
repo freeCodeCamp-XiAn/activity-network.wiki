@@ -28,7 +28,7 @@
 |[谷中仁](https://github.com/guzhongren)|是|是|-|是|
 |[易海门](https://github.com/haihaio)|是|是|-|是|
 |[张峰涛]()|是|-|-|-|-|
-|[罗铭](https://github.com/kuparuysaka)|是|-|-|-|是|
+|[罗铭](https://github.com/kuparuysaka)|是|-|-|是|-|
 
 ## 社区开源项目
 
