@@ -25,8 +25,8 @@
 |名称|技术支持|产品运营|视觉设计|城市推广|
 |----|----|----|----|----|
 |[韩亦乐](https://github.com/hylerrix)|是|是|-|是|
-|[谷中仁](https://github.com/guzhongren)|是|是|-|是|
-|[易海门](https://github.com/haihaio)|是|是|-|是|
+|[谷中仁](https://github.com/guzhongren)|是|-|-|-|
+|[易海门](https://github.com/haihaio)|是|是|-|-|
 |[张峰涛]()|是|-|-|-|-|
 |[罗铭](https://github.com/kuparuysaka)|是|-|-|是|-|
 
