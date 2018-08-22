@@ -30,7 +30,7 @@
 |----|----|----|----|
 |[韩亦乐](https://github.com/hylerrix)|是|-|是|
 |[薛开麒](https://github.com/AqingCyan)|是|-|-|
-|[请认领]()|-|-|-|
+|[王晨宇]()|-|-|-|
 
 ## 产品技术 tech-leader
 
