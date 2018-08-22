@@ -38,11 +38,11 @@
 
 > P.S.2: 技术贡献应该放开给社区所有成员，让每个加入社区的人都能感受到自己的温度，这里的 leader 必须负责主导至少社区开源项目，需要一定的产品意识和编程实力，但不一定亲自编程，随时推进、改进开源项目。
 
-|名称|产品技术|目前主导的社区开源项目|
+|名称|产品技术|目前主导的开源项目|
 |----|----|----|
 |[张峰涛](https://github.com/PriceZh)|是|[2018 西安 Web 前端大会官网](https://github.com/freeCodeCamp-XiAn/WFE-Conf)|
 |[谷中仁](https://github.com/guzhongren)|是|[请填写]()|
-|[易海门](https://github.com/haihaio)|是|[请填写]()|
+|[易海门](https://github.com/haihaio)|是|[gank: 基于 Ionic3 的简单App](https://github.com/haihaio/gank)|
 |[罗铭](https://github.com/kuparuysaka)|是|[请填写]()|
 
 ## 社区开源项目
