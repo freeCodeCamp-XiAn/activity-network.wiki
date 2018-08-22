@@ -25,7 +25,7 @@
 > P.S.2: 运营团队专注运营任务，负责活动推进、公众号产品体系建设
 
 |名称|社区运营|视觉设计|城市推广|
-|----|----|----|----|----|
+|----|----|----|----|
 |[韩亦乐](https://github.com/hylerrix)|是|-|是|
 |[薛开麒](https://github.com/AqingCyan)|是|-|-|
 |[王晨宇](http://github.com/wcy4025264)|是|-|-|
@@ -39,10 +39,10 @@
 |名称|产品技术|主导项目|
 |----|----|----|
 |[张峰涛](https://github.com/PriceZh)|是|[2018 西安 Web 前端大会官网](https://github.com/freeCodeCamp-XiAn/WFE-Conf)|
-|[谷中仁](https://github.com/guzhongren)|是||
-|[易海门](https://github.com/haihaio)|是||
-|[罗铭](https://github.com/kuparuysaka)|是||
-|[请认领]()|-||
+|[谷中仁](https://github.com/guzhongren)|是|[请填写]()|
+|[易海门](https://github.com/haihaio)|是|[请填写]()|
+|[罗铭](https://github.com/kuparuysaka)|是|[请填写]()|
+|[请认领]()|-|-|
 
 ## 社区开源项目
 
